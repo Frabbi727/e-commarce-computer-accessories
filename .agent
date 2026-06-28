@@ -1,0 +1,6 @@
+# Antigravity Agent Configuration
+
+This file points to the project rules and configurations defined under the `.agents` workspace customization directory.
+
+For detailed guidelines, architecture principles (Modular Monolith, DDD, Clean Architecture), and stack settings, refer to:
+- [.agents/AGENTS.md](file://.agents/AGENTS.md)
